@@ -1,0 +1,181 @@
+﻿@page
+@model IndexModel
+
+@{
+    ViewData["Title"] = "Практичні Завдання з Tailwind CSS";
+}
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <!-- Підключення шрифту Inter через тег link -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Підключення Tailwind CSS через CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+    </style>
+</head>
+<body class="min-h-screen p-8 lg:p-12">
+
+    <div class="space-y-16">
+
+        <!-- ЗАВДАННЯ 1: Flexbox-контейнер із кнопками -->
+        <section class="bg-white p-6 rounded-2xl shadow-xl">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 border-b pb-2">1. Flexbox-контейнер із кнопками</h2>
+            
+            <div class="flex items-center justify-center min-h-[150px] border border-dashed border-gray-300 p-4 rounded-xl">
+                
+                <div class="flex w-full max-w-xl justify-between space-x-4">
+                    
+                    <button class="flex-1 text-white p-4 rounded-lg bg-green-500 hover:bg-green-700 transition duration-300 font-semibold shadow-md">
+                        Кнопка 1
+                    </button>
+                    
+                    <button class="flex-1 text-white p-4 rounded-lg bg-green-500 hover:bg-green-700 transition duration-300 font-semibold shadow-md">
+                        Кнопка 2
+                    </button>
+                    
+                    <button class="flex-1 text-white p-4 rounded-lg bg-green-500 hover:bg-green-700 transition duration-300 font-semibold shadow-md">
+                        Кнопка 3
+                    </button>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- ЗАВДАННЯ 2: Grid-картки з адаптивністю -->
+        <section class="bg-white p-6 rounded-2xl shadow-xl">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 border-b pb-2">2. Grid-картки з адаптивністю</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-blue-400">
+                    <h3 class="text-xl font-semibold mb-2">Картка 1</h3>
+                    <p class="text-gray-600">Мобільні: 1 колонка.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-blue-400">
+                    <h3 class="text-xl font-semibold mb-2">Картка 2</h3>
+                    <p class="text-gray-600">Планшети (md): 2 колонки.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-blue-400">
+                    <h3 class="text-xl font-semibold mb-2">Картка 3</h3>
+                    <p class="text-gray-600">Десктопи (lg): 4 колонки.</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-blue-400">
+                    <h3 class="text-xl font-semibold mb-2">Картка 4</h3>
+                    <p class="text-gray-600">Адаптивний Grid.</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- ЗАВДАННЯ 3: Стилізована форма -->
+        <section class="bg-white p-6 rounded-2xl shadow-xl">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 border-b pb-2">3. Стилізована форма логіну</h2>
+            
+            <div class="w-full max-w-md mx-auto p-6 bg-gray-50 rounded-xl shadow-inner">
+                <form class="space-y-4">
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="email" name="email" placeholder="gmail.com" required
+                               class="w-full py-2 px-4 border-2 border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-300"
+                        >
+                    </div>
+                    
+                    <div>
+                        <label for="password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+                        <input type="password" id="password" name="password" placeholder="••••••••" required
+                               class="w-full py-2 px-4 border-2 border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition duration-300"
+                        >
+                    </div>
+                    
+                    <button type="submit"
+                            class="w-full py-3 px-4 bg-blue-600 text-white rounded-lg hover:bg-blue-800 transition duration-300 font-bold shadow-md transform hover:shadow-lg"
+                    >
+                        Login
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- ЗАВДАННЯ 4: Анімації та трансформації -->
+        <section class="bg-white p-6 rounded-2xl shadow-xl">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 border-b pb-2">4. Анімації та трансформації</h2>
+            
+            <div class="flex flex-col items-center space-y-8">
+
+                <div class="w-full max-w-sm p-10 bg-indigo-100 rounded-2xl shadow-lg text-center
+                            transition duration-300 ease-in-out transform
+                            hover:scale-110 hover:rotate-5 cursor-pointer border border-indigo-300">
+                    <p class="text-xl font-bold text-indigo-700">Наведіть курсор сюди!</p>
+                    <p class="text-sm text-indigo-500 mt-2">Scale-110 та Rotate-5.</p>
+                </div>
+
+                <button class="bg-red-500 text-white py-2 px-6 rounded-full font-bold shadow-lg
+                                animate-pulse hover:animate-none transition duration-300">
+                    <span class="text-sm">Пульсуюча кнопка</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- ЗАВДАННЯ 5: Сучасний макет “Landing page” -->
+        <section class="p-6 rounded-2xl bg-gradient-to-br from-blue-50 to-indigo-100 shadow-2xl">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 border-b pb-2">5. Сучасний макет "Landing Page"</h2>
+
+            <div class="text-center mb-12 py-10">
+                <h1 class="text-5xl font-extrabold text-gray-900 mb-4 tracking-tight">
+                    Створіть свій цифровий простір
+                </h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                    Використовуйте потужність Tailwind CSS для створення швидких, адаптивних та візуально привабливих інтерфейсів.
+                </p>
+                
+                <button class="bg-indigo-600 text-white text-lg py-3 px-8 rounded-full font-bold shadow-xl
+                                hover:bg-indigo-700 transition duration-300 transform hover:-translate-y-0.5">
+                    Розпочати зараз
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 transform hover:shadow-2xl hover:scale-[1.02] transition duration-300">
+                    <div class="h-24 bg-gray-200 rounded-lg mb-4 flex items-center justify-center text-4xl text-indigo-500">
+                        <span aria-label="Icon">✨</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Швидка розробка</h3>
+                    <p class="text-gray-600">Завдяки утилітарним класам, ви пишете CSS прямо в HTML.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 transform hover:shadow-2xl hover:scale-[1.02] transition duration-300">
+                    <div class="h-24 bg-gray-200 rounded-lg mb-4 flex items-center justify-center text-4xl text-indigo-500">
+                        <span aria-label="Icon">📱</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Повна адаптивність</h3>
+                    <p class="text-gray-600">Легко контролюйте вигляд елементів на різних пристроях.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 transform hover:shadow-2xl hover:scale-[1.02] transition duration-300">
+                    <div class="h-24 bg-gray-200 rounded-lg mb-4 flex items-center justify-center text-4xl text-indigo-500">
+                        <span aria-label="Icon">🎨</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Сучасний дизайн</h3>
+                    <p class="text-gray-600">Вбудована система кольорів, тіней та типографіки.</p>
+                </div>
+                
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
